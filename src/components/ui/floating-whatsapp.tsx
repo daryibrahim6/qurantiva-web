@@ -28,19 +28,23 @@ export function FloatingWhatsApp() {
             href={waLink}
             target="_blank"
             rel="noopener noreferrer"
-            onClick={() => trackEvent("Contact", { content_name: "Chat WhatsApp - Floating" })}
-            className="flex items-center gap-3 rounded-full bg-white px-4 py-3 text-sm font-medium text-accent-900 shadow-lg ring-1 ring-accent-100 transition-all hover:bg-accent-50"
+            onClick={() =>
+              trackEvent("Contact", {
+                content_name: "Chat WhatsApp - Floating",
+              })
+            }
+            className="flex items-center gap-3 rounded-full bg-surface px-4 py-3 text-sm font-medium text-accent-900 shadow-lg ring-1 ring-accent-900/20 transition-all hover:bg-paper"
           >
-            <FaWhatsapp className="size-5 text-[#25D366]" />
+            <FaWhatsapp className="size-5 text-whatsapp" aria-hidden="true" />
             Chat WhatsApp
           </a>
           <a
             href={WA_CHANNEL_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-3 rounded-full bg-white px-4 py-3 text-sm font-medium text-accent-900 shadow-lg ring-1 ring-accent-100 transition-all hover:bg-accent-50"
+            className="flex items-center gap-3 rounded-full bg-surface px-4 py-3 text-sm font-medium text-accent-900 shadow-lg ring-1 ring-accent-900/20 transition-all hover:bg-paper"
           >
-            <Radio className="size-5 text-primary-800" />
+            <Radio className="size-5 text-accent-900" aria-hidden="true" />
             Gabung Channel WA
           </a>
         </div>
@@ -48,15 +52,17 @@ export function FloatingWhatsApp() {
       <button
         onClick={() => setOpen(!open)}
         aria-label={open ? "Tutup menu WhatsApp" : "Buka menu WhatsApp"}
-        className="relative flex size-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg shadow-[#25D366]/30 transition-transform duration-200 hover:scale-110"
+        aria-expanded={open}
+        aria-haspopup="true"
+        className="relative flex size-14 items-center justify-center rounded-full bg-whatsapp text-surface shadow-lg shadow-whatsapp/30 transition-transform duration-200 hover:scale-110"
       >
         {!open && (
-          <span className="absolute inset-0 animate-ping rounded-full bg-[#25D366] opacity-20" />
+          <span className="absolute inset-0 animate-ping rounded-full bg-whatsapp opacity-20" />
         )}
         {open ? (
-          <X className="relative size-6" />
+          <X className="relative size-6" aria-hidden="true" />
         ) : (
-          <FaWhatsapp className="relative size-7" />
+          <FaWhatsapp className="relative size-7" aria-hidden="true" />
         )}
       </button>
     </div>

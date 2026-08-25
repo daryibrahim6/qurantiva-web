@@ -43,7 +43,9 @@ export function TubelightNavBar({ items, className }: NavBarProps) {
 
           if (visible[0]) {
             const id = visible[0].target.getAttribute("id");
-            const match = items.find((item) => item.url.replace(/^\//, "") === `#${id}`);
+            const match = items.find(
+              (item) => item.url.replace(/^\//, "") === `#${id}`,
+            );
             if (match) setActiveTab(match.name);
           }
         },
@@ -98,7 +100,7 @@ export function TubelightNavBar({ items, className }: NavBarProps) {
           className,
         )}
       >
-        <div className="flex items-center gap-1 rounded-2xl border border-accent-200/60 bg-white/95 p-2 shadow-lg shadow-accent-900/10">
+        <div className="flex items-center gap-1 rounded-2xl border border-paper bg-surface/95 p-2 shadow-lg shadow-accent-900/10">
           {items.map((item) => {
             const Icon = item.icon;
             const isActive = activeTab === item.name;
@@ -116,18 +118,18 @@ export function TubelightNavBar({ items, className }: NavBarProps) {
                   className={cn(
                     "relative flex items-center justify-center rounded-xl p-2.5 transition-colors",
                     isActive
-                      ? "bg-primary-100 text-primary-700"
-                      : "text-accent-600 hover:bg-accent-50 hover:text-primary-600",
+                      ? "bg-primary-500 text-accent-900"
+                      : "text-accent-600 hover:bg-paper hover:text-accent-900",
                   )}
                 >
                   <Icon size={22} strokeWidth={2.5} />
                   {isActive && (
-                    <div className="absolute -top-1 left-1/2 h-1 w-1 -translate-x-1/2 rounded-full bg-primary-500" />
+                    <div className="absolute -top-1 left-1/2 h-1 w-1 -translate-x-1/2 rounded-full bg-accent-900" />
                   )}
                 </motion.div>
                 <span
                   className={cn(
-                    "pointer-events-none absolute -top-9 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-md bg-accent-900 px-2 py-1 text-xs text-white opacity-0 transition-opacity group-hover:opacity-100",
+                    "pointer-events-none absolute -top-9 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-md bg-accent-900 px-2 py-1 text-xs text-surface opacity-0 transition-opacity group-hover:opacity-100",
                   )}
                 >
                   {item.name}
@@ -145,7 +147,7 @@ export function TubelightNavBar({ items, className }: NavBarProps) {
           className,
         )}
       >
-        <div className="flex items-center gap-1.5 rounded-full border border-accent-200/60 bg-white/90 p-1.5 shadow-lg shadow-accent-900/10">
+        <div className="flex items-center gap-1.5 rounded-full border border-paper bg-surface/90 p-1.5 shadow-lg shadow-accent-900/10">
           {items.map((item) => {
             const Icon = item.icon;
             const isActive = activeTab === item.name;
@@ -158,8 +160,8 @@ export function TubelightNavBar({ items, className }: NavBarProps) {
                 aria-label={item.name}
                 className={cn(
                   "relative cursor-pointer text-base font-semibold px-5 py-2.5 rounded-full transition-colors",
-                  "text-accent-600 hover:text-primary-600",
-                  isActive && "text-primary-700",
+                  "text-accent-600 hover:bg-paper hover:text-accent-900",
+                  isActive && "text-accent-900",
                 )}
               >
                 <span className="hidden md:inline">{item.name}</span>
@@ -177,11 +179,11 @@ export function TubelightNavBar({ items, className }: NavBarProps) {
                       damping: 30,
                     }}
                   >
-                    <div className="absolute inset-0 rounded-full bg-primary-100/80" />
-                    <div className="absolute -top-2 left-1/2 -translate-x-1/2 w-8 h-1 rounded-t-full bg-primary-500">
-                      <div className="absolute w-12 h-6 rounded-full bg-primary-400/30 blur-md -top-2 -left-2" />
-                      <div className="absolute w-8 h-6 rounded-full bg-primary-400/30 blur-md -top-1" />
-                      <div className="absolute w-4 h-4 rounded-full bg-primary-400/30 blur-sm top-0 left-2" />
+                    <div className="absolute inset-0 rounded-full bg-paper shadow-[0_0_24px_-4px_color-mix(in_srgb,var(--color-primary-500)_35%,transparent)]" />
+                    <div className="absolute -top-2 left-1/2 -translate-x-1/2 h-1 w-8 rounded-t-full bg-primary-500">
+                      <div className="absolute -left-2 -top-2 h-6 w-12 rounded-full bg-primary-500/30 blur-md" />
+                      <div className="absolute -top-1 left-0 h-6 w-8 rounded-full bg-primary-500/30 blur-md" />
+                      <div className="absolute top-0 left-2 h-4 w-4 rounded-full bg-primary-500/20 blur-sm" />
                     </div>
                   </motion.div>
                 )}

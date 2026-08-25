@@ -3,6 +3,7 @@ import Script from "next/script";
 import { Plus_Jakarta_Sans, Amiri } from "next/font/google";
 import { cn } from "@/lib/utils";
 import { FloatingWhatsApp } from "@/components/ui/floating-whatsapp";
+import { Footer } from "@/components/sections/footer";
 import "./globals.css";
 
 const META_PIXEL_ID = "1526407265430075";
@@ -29,9 +30,9 @@ export const metadata: Metadata = {
   metadataBase: new URL(
     process.env.NEXT_PUBLIC_SITE_URL ?? "https://qurantiva.online",
   ),
-  title: "Qurantiva - Belajar Ngaji Online Privat 1-on-1",
+  title: "Qurantiva - Les Ngaji Online Privat 1-on-1",
   description:
-    "Belajar ngaji online privat 1-on-1 bersama mentor hafidz bersertifikat. Jadwal fleksibel, mulai dari Rp 25.000.",
+    "Les ngaji online privat 1-on-1 dengan mentor hafidz bersertifikat. Pilih durasi 30 atau 60 menit, mulai dari Rp180.000. Jadwal fleksibel, cocok untuk dewasa & anak.",
   keywords: [
     "belajar ngaji online",
     "mengaji online",
@@ -44,18 +45,21 @@ export const metadata: Metadata = {
     "mentor hafidz bersertifikat",
     "privat 1-on-1 Al-Qur'an",
     "pendidikan Al-Qur'an daring",
+    "les ngaji 30 menit",
+    "les ngaji 60 menit",
+    "paket ngaji privat murah",
+    "kursus ngaji online dewasa",
   ],
   authors: [{ name: "Qurantiva" }],
   creator: "Qurantiva",
   publisher: "Qurantiva",
   alternates: {
-    canonical:
-      process.env.NEXT_PUBLIC_SITE_URL ?? "https://qurantiva.online",
+    canonical: process.env.NEXT_PUBLIC_SITE_URL ?? "https://qurantiva.online",
   },
   openGraph: {
-    title: "Qurantiva - Belajar Ngaji Online Privat 1-on-1",
+    title: "Qurantiva - Les Ngaji Online Privat 1-on-1",
     description:
-      "Belajar ngaji online privat 1-on-1 bersama mentor hafidz bersertifikat. Jadwal fleksibel, mulai dari Rp 25.000.",
+      "Les ngaji online privat 1-on-1 dengan mentor hafidz bersertifikat. Pilih durasi 30 atau 60 menit, mulai dari Rp180.000. Jadwal fleksibel.",
     type: "website",
     locale: "id_ID",
     url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://qurantiva.online",
@@ -63,9 +67,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Qurantiva - Belajar Ngaji Online Privat 1-on-1",
+    title: "Qurantiva - Les Ngaji Online Privat 1-on-1",
     description:
-      "Belajar ngaji online privat 1-on-1 bersama mentor hafidz bersertifikat. Jadwal fleksibel, mulai dari Rp 25.000.",
+      "Les ngaji online privat 1-on-1 dengan mentor hafidz bersertifikat. Pilih durasi 30 atau 60 menit, mulai dari Rp180.000.",
   },
   robots: {
     index: true,
@@ -88,7 +92,11 @@ export default function RootLayout({
       lang="id"
       suppressHydrationWarning
       data-scroll-behavior="smooth"
-      className={cn(jakartaSans.variable, amiri.variable, "h-full antialiased scroll-smooth")}
+      className={cn(
+        jakartaSans.variable,
+        amiri.variable,
+        "h-full antialiased scroll-smooth",
+      )}
     >
       <body className="min-h-full flex flex-col" suppressHydrationWarning>
         <Script id="meta-pixel" strategy="afterInteractive">
@@ -114,6 +122,7 @@ fbq('track', 'PageView');`}
           />
         </noscript>
         {children}
+        <Footer />
         <FloatingWhatsApp />
         <script
           type="application/ld+json"
@@ -122,9 +131,10 @@ fbq('track', 'PageView');`}
               "@context": "https://schema.org",
               "@type": "EducationalOrganization",
               name: "Qurantiva",
-              url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://qurantiva.online",
+              url:
+                process.env.NEXT_PUBLIC_SITE_URL ?? "https://qurantiva.online",
               description:
-                "Belajar ngaji online privat 1-on-1 bersama mentor hafidz bersertifikat. Jadwal fleksibel, mulai dari Rp 25.000.",
+                "Les ngaji online privat 1-on-1 dengan mentor hafidz bersertifikat. Tersedia paket durasi 30 menit & 60 menit, mulai dari Rp180.000.",
               sameAs: ["https://instagram.com/qurantiva.id"],
             }),
           }}

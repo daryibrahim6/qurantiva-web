@@ -8,7 +8,6 @@ export const CONTACTS = {
 export const NAV_LINKS = [
   { label: "Beranda", href: "/#hero" },
   { label: "Keunggulan", href: "/#features" },
-  { label: "Program", href: "/#programs" },
   { label: "Paket", href: "/#pricing" },
   { label: "Sertifikasi", href: "/#certificates" },
   { label: "FAQ", href: "/#faq" },
@@ -17,229 +16,303 @@ export const NAV_LINKS = [
 export const FEATURES = [
   {
     icon: "UserCheck",
-    title: "Belajar Private",
-    desc: "Pembelajaran 1-on-1 yang intens dengan pengajar berpengalaman. Fokus 100% pada perkembanganmu.",
+    title: "Belajar Private 1-on-1",
+    desc: "Satu murid satu pengajar, durasi 30 atau 60 menit per sesi. Fokus koreksi bacaan langsung tanpa terganggu anggota kelas lain.",
   },
   {
     icon: "RefreshCw",
-    title: "Bisa Request Ganti Ustadz/ah",
-    desc: "Tidak cocok dengan mentor? Kamu bisa request ganti tanpa biaya tambahan. Kenyamananmu adalah prioritas.",
+    title: "Ganti Pengajar Tanpa Biaya",
+    desc: "Tidak cocok dengan mentor? Kamu bisa request ganti pengajar sesuai preferensi, tanpa biaya tambahan.",
   },
   {
     icon: "CalendarClock",
     title: "Jadwal Fleksibel",
-    desc: "Waktu belajar yang sepenuhnya adaptif dan dapat disesuaikan dengan kesibukanmu.",
+    desc: "Atur jadwal belajar sendiri, Senin–Minggu. Tinggal konfirmasi sebelumnya agar sesi bisa mengikuti ritme harianmu.",
   },
   {
     icon: "BookOpen",
-    title: "Bisa Request Materi",
-    desc: "Kamu bisa request materi tertentu agar proses belajar lebih tepat sasaran dan efisien.",
+    title: "Request Materi",
+    desc: "Fokus belajar bisa kamu tentukan: tajwid, makhraj, tahsin, atau persiapan hafalan. Kurikulum menyesuaikan targetmu.",
   },
   {
     icon: "ChartLine",
     title: "Laporan Progress Berkala",
-    desc: "Evaluasi capaian belajar di setiap pertemuan. Tersedia gratis untuk memantau perkembangan secara transparan.",
+    desc: "Terima catatan evaluasi tertulis dengan poin perbaikan dan target selanjutnya, sesuai jadwal paket yang kamu pilih.",
   },
   {
     icon: "Users",
-    title: "Komunitas",
-    desc: "Layanan komunitas bagi siapa saja yang pernah belajar di Qurantiva. Di sini kita berkembang bersama-sama.",
-  },
-];
-
-export const PROGRAMS = [
-  {
-    title: "Kelas Private",
-    desc: "Kelas intensif dengan bimbingan 1-on-1, kurikulum terarah, dan fleksibel. Setiap siswa dipastikan mendapat pendampingan sesuai target dan ritme belajar.",
-    badge: "Populer",
-  },
-  {
-    title: "Kelas Starter",
-    desc: "Kelas 1-on-1 bersama tutor selama 1 sesi untuk mengecek kemampuanmu secara akurat. Sekaligus sebagai gerbang awal menjadi bagian dari komunitas Qurantiva.",
-    badge: "Trial",
-  },
-  {
-    title: "Kelas Berkelompok",
-    desc: "Model pembelajaran Al-Qur'an bersama dalam kelompok kecil dengan seorang pengajar. Peserta belajar membaca dan memperbaiki bacaan secara kolektif.",
-    badge: "Sosial",
+    title: "Akses Qurantiva Circle",
+    desc: "Komunitas alumni gratis setelah 1 bulan belajar: murajaah bersama, diskon paket privat, dan event eksklusif.",
   },
 ];
 
 export const METHODS = [
   {
+    icon: "Heart",
     name: "Pendekatan Ramah & Menyentuh Hati",
-    desc: "Menggunakan pendekatan \"keibuan\" yang sabar, ramah, dan penuh kasih sayang. Murid belajar tanpa rasa takut salah atau tertekan.",
+    desc: "Diajar dengan sikap sabar dan penuh kasih sayang. Cocok untuk anak maupun dewasa yang belajar dari nol tanpa rasa takut salah.",
   },
   {
+    icon: "Target",
     name: "Berorientasi Tartil Sejak Awal",
-    desc: "Tidak hanya mengejar kelancaran atau kecepatan membaca, metode ini menekankan ketepatan tajwid dan makhraj secara benar sejak halaman pertama.",
+    desc: "Fokus pada ketepatan tajwid dan makhraj mulai halaman pertama, bukan sekadar kelancaran atau kecepatan membaca.",
   },
   {
+    icon: "FileCheck",
     name: "Sistem Belajar Terstandar",
-    desc: "Setiap tahapan dan jilid memiliki parameter kelulusan yang jelas dan baku, memastikan kualitas bacaanmu terjamin mutunya secara konsisten.",
+    desc: "Setiap jilid punya parameter kelulusan baku yang jelas, sehingga kualitas bacaan terjaga konsisten antar pengajar.",
   },
   {
+    icon: "Brain",
     name: "Mudah Dipahami Segala Usia",
-    desc: "Menggunakan nada atau irama khas yang konstan saat melafalkan ayat. Hal ini mempermudah ingatan visual dan auditori, baik untuk anak-anak maupun dewasa.",
+    desc: "Menggunakan irama tartil yang konstan, membantu anak-anak dan dewasa lebih cepat mengingat bunyi dan gerakan bacaan.",
   },
   {
+    icon: "Clock",
     name: "Efektif & Efisien Waktu",
-    desc: "Pola pembelajarannya dirancang terstruktur dan langsung pada inti materi. Murid bisa melihat perkembangan kualitas bacaannya secara nyata dalam waktu yang relatif lebih terukur.",
+    desc: "Setiap sesi langsung fokus pada koreksi inti, tanpa banyak basa-basi, sehingga waktu belajar dimaksimalkan.",
   },
 ];
 
 export const PRICING = [
   {
-    name: "Paket I",
-    price: "Rp. 300.000",
-    period: "/ 1 bulan",
+    category: "Paket Privat 30 Menit",
+    formTitle: "Paket Praktis",
+    duration: "30 menit / sesi",
+    slug: "paket-privat-30-menit",
+    image: "/assets/paket-kelas-30-menit.webp",
+    formImage: "/assets/people/ilda.webp",
+    tagline: "Tanpa Rasa Gengsi",
     features: [
-      "Sesi privat eksklusif 1-on-1",
-      "4x Pertemuan Mengaji",
-      "Jadwal Menyesuaikan Kamu",
-      "Free Modul & Laporan Perkembangan",
-      "Guru Ngaji Bersertifikat",
-      "Pemantauan Progress Berkelanjutan",
-      "Durasi Maksimal 50 Menit / sesi",
-      "Akses Qurantiva Circle (1 Bulan)",
+      { text: "Sesi privat eksklusif 1-on-1" },
+      { text: "Jadwal Menyesuaikan Kamu" },
+      { text: "Free Modul & Laporan Perkembangan" },
+      { text: "Guru Ngaji Bersertifikat Resmi" },
+      { text: "Pemantauan Progress Berkelanjutan" },
+      { text: "Akses Qurantiva Circle", gift: true },
     ],
-    highlight: false,
-    ctaText: "Pilih Paket I",
+    ctaText: "Pilih Paket",
+    tiers: [
+      {
+        name: "Paket I",
+        price: "Rp180.000",
+        period: "/ 1 bulan",
+        meetings: "4x Pertemuan",
+        duration: "Durasi Maksimal 30 Menit / sesi",
+        circle: "Akses Qurantiva Circle (1 Bulan)",
+      },
+      {
+        name: "Paket II",
+        price: "Rp250.000",
+        period: "/ 1 bulan",
+        meetings: "6x Pertemuan",
+        duration: "Durasi Maksimal 30 Menit / sesi",
+        circle: "Akses Qurantiva Circle (1 Bulan)",
+        recommended: true,
+      },
+      {
+        name: "Paket III",
+        price: "Rp340.000",
+        period: "/ 1 bulan",
+        meetings: "8x Pertemuan",
+        duration: "Durasi Maksimal 30 Menit / sesi",
+        circle: "Akses Qurantiva Circle (2 Bulan)",
+      },
+      {
+        name: "Paket IV",
+        price: "Rp480.000",
+        period: "/ 1 bulan",
+        meetings: "12x Pertemuan",
+        duration: "Durasi Maksimal 30 Menit / sesi",
+        circle: "Akses Qurantiva Circle (3 Bulan)",
+      },
+    ],
   },
   {
-    name: "Paket II",
-    price: "Rp. 570.000",
-    period: "/ 2 bulan",
+    category: "Paket Privat 60 Menit",
+    formTitle: "Paket Advance",
+    duration: "60 menit / sesi",
+    slug: "paket-privat-60-menit",
+    image: "/assets/paket-kelas-60-menit.webp",
+    formImage: "/assets/people/izmi-2.webp",
+    tagline: "Cepat Fasih",
     features: [
-      "Sesi privat eksklusif 1-on-1",
-      "8x Pertemuan Mengaji",
-      "Jadwal Menyesuaikan Kamu",
-      "Free Modul & Laporan Perkembangan",
-      "Guru Ngaji Bersertifikat",
-      "Pemantauan Progress Berkelanjutan",
-      "Durasi Maksimal 50 Menit / sesi",
-      "Akses Qurantiva Circle (2 Bulan)",
+      { text: "Sesi privat eksklusif 1-on-1" },
+      { text: "Jadwal Menyesuaikan Kamu" },
+      { text: "Free Modul & Laporan Perkembangan" },
+      { text: "Guru Ngaji Bersertifikat Resmi" },
+      { text: "Pemantauan Progress Berkelanjutan" },
+      { text: "Akses Qurantiva Circle", gift: true },
     ],
-    highlight: true,
-    ctaText: "Pilih Paket II",
+    ctaText: "Pilih Paket",
+    tiers: [
+      {
+        name: "Paket I",
+        price: "Rp300.000",
+        period: "/ 1 bulan",
+        meetings: "4x Pertemuan",
+        duration: "Durasi Maksimal 60 Menit / sesi",
+        circle: "Akses Qurantiva Circle (1 Bulan)",
+      },
+      {
+        name: "Paket II",
+        price: "Rp450.000",
+        period: "/ 1 bulan",
+        meetings: "6x Pertemuan",
+        duration: "Durasi Maksimal 60 Menit / sesi",
+        circle: "Akses Qurantiva Circle (1 Bulan)",
+        recommended: true,
+      },
+      {
+        name: "Paket III",
+        price: "Rp570.000",
+        period: "/ 1 bulan",
+        meetings: "8x Pertemuan",
+        duration: "Durasi Maksimal 60 Menit / sesi",
+        circle: "Akses Qurantiva Circle (2 Bulan)",
+      },
+      {
+        name: "Paket IV",
+        price: "Rp800.000",
+        period: "/ 1 bulan",
+        meetings: "12x Pertemuan",
+        duration: "Durasi Maksimal 60 Menit / sesi",
+        circle: "Akses Qurantiva Circle (3 Bulan)",
+      },
+    ],
   },
   {
-    name: "Paket III",
-    price: "Rp. 800.000",
-    period: "/ 3 bulan",
+    category: "Kelas Starter",
+    formTitle: "Paket Starter",
+    duration: "1 sesi",
+    slug: "kelas-starter",
+    image: "/assets/kelas-starter.webp",
+    formImage: "/assets/people/ayi.webp",
+    tagline: "Langkah Pertama",
     features: [
-      "Sesi privat eksklusif 1-on-1",
-      "12x Pertemuan Mengaji",
-      "Jadwal Menyesuaikan Kamu",
-      "Free Modul & Laporan Perkembangan",
-      "Guru Ngaji Bersertifikat",
-      "Pemantauan Progress Berkelanjutan",
-      "Durasi Maksimal 50 Menit / sesi",
-      "Akses Qurantiva Circle (3 Bulan)",
+      { text: "Sesi Privat 1-on-1" },
+      { text: "Fleksibel 1 sesi" },
+      { text: "Pengajar bersertifikat resmi" },
+      { text: "Laporan progress" },
+      { text: "Kelas Placement Test" },
+      { text: "Rekomendasi belajar sesuai kompetensi" },
     ],
-    highlight: false,
-    ctaText: "Pilih Paket III",
-  },
-  {
-    name: "Paket Berkelompok",
-    price: "Rp. 300.000",
-    period: "",
-    features: [
-      "10x Pertemuan Interaktif",
-      "Kelompok Kecil (Maksimal 5 Orang)",
-      "Suasana Belajar Suportif & Menyenangkan",
-      "Modul & Materi Pembelajaran Gratis",
-      "Laporan Perkembangan Hasil Belajar",
-      "Durasi Maksimal 90 Menit / sesi",
-      "Pengajar Bersertifikat",
-      "Akses Qurantiva Circle (selama kelas berlangsung)",
-    ],
-    highlight: false,
-    ctaText: "Pilih Berkelompok",
-  },
-  {
-    name: "Kelas Starter",
-    price: "Rp. 25.000",
-    period: "/ sesi",
-    features: [
-      "Sesi Privat 1-on-1",
-      "1x Pertemuan",
-      "Kelas Placement Test",
-      "Konsultasi Target Belajar dengan Mentor",
-      "Laporan Evaluasi",
-      "Feedback langsung dari tutor",
-      "Rekomendasi belajar sesuai kompetensi",
-    ],
-    highlight: false,
     ctaText: "Coba Sekarang",
+    tiers: [
+      {
+        name: "Kelas Starter",
+        price: "Rp25.000",
+        period: "/ sesi",
+        meetings: "1x Pertemuan",
+        duration: "Durasi Maksimal 30 Menit",
+        circle: "Laporan Evaluasi",
+        recommended: true,
+      },
+    ],
+  },
+  {
+    category: "Kelas Berkelompok",
+    formTitle: "Paket Berkelompok",
+    duration: "10x Pertemuan / batch",
+    slug: "kelas-berkelompok",
+    image: "/assets/kelas-berkelompok.webp",
+    formImage: "/assets/people/izmi-1.webp",
+    tagline: "Hemat & Seru",
+    features: [
+      { text: "10x Pertemuan Interaktif" },
+      { text: "Kelompok Kecil (Maksimal 5 Orang)" },
+      { text: "Sesi Durasi 90 Menit" },
+      { text: "1-2x seminggu" },
+      { text: "Pengajar bersertifikat resmi" },
+      { text: "Akses Qurantiva Circle", gift: true },
+    ],
+    ctaText: "Pilih Berkelompok",
+    tiers: [
+      {
+        name: "Kelas Berkelompok",
+        price: "Rp300.000",
+        period: "/ batch",
+        meetings: "10x Pertemuan",
+        duration: "Sesi Durasi 90 Menit",
+        circle: "Akses Qurantiva Circle (selama kelas berlangsung)",
+      },
+    ],
   },
 ];
 
 export const COMPARISON = {
-  features: [
-    "Sesi Privat 1-on-1",
-    "Jadwal Fleksibel (Bebas Atur Waktu)",
-    "Pengajar Bersertifikat & Berpengalaman",
-    "Hasil Placement Test",
-    "Free Modul & Materi Pembelajaran",
-    "Laporan Progress Belajar",
-    "Bisa Reschedule / Atur Ulang Sesi",
-    "Garansi Bebas Ganti Pengajar",
-    "Konsultasi Pendampingan",
-    "Rekap Bacaan & Evaluasi Mentor",
-    "Tracker Konsisten Bulanan",
-    "Akses Qurantiva Circle",
-  ],
-  programs: [
+  programs: ["Kelas Private", "Kelas Starter", "Kelas Berkelompok"],
+  groups: [
     {
-      name: "Private",
-      values: [
-        { check: true },
-        { check: true },
-        { check: true },
-        { check: true },
-        { check: true },
-        { check: true, note: "Setiap Sesi" },
-        { check: true, note: "Min H-1" },
-        { check: true },
-        { check: true },
-        { check: true },
-        { check: true },
-        { check: true, note: "1–3 Bulan" },
+      category: "Sesi",
+      rows: [
+        {
+          feature: "Sesi Privat 1-on-1",
+          values: [{ check: true }, { check: true }, { check: false }],
+        },
+        {
+          feature: "Jadwal Fleksibel (Bebas Atur Waktu)",
+          values: [
+            { check: true },
+            { check: true },
+            { check: false, note: "Jadwal tetap" },
+          ],
+        },
+        {
+          feature: "Bisa Reschedule / Atur Ulang Sesi",
+          values: [
+            { check: true, note: "H-1" },
+            { check: false },
+            { check: false },
+          ],
+        },
       ],
     },
     {
-      name: "Berkelompok",
-      values: [
-        { check: false },
-        { check: false },
-        { check: true },
-        { check: true },
-        { check: true },
-        { check: true, note: "Berkala" },
-        { check: false },
-        { check: false },
-        { check: false },
-        { check: false },
-        { check: true },
-        { check: true, note: "1 Program" },
+      category: "Materi & Evaluasi",
+      rows: [
+        {
+          feature: "Laporan Progress Belajar",
+          values: [
+            { check: true, note: "Setiap sesi" },
+            { check: true, note: "Evaluasi awal" },
+            { check: true, note: "Berkala" },
+          ],
+        },
+        {
+          feature: "Rekap Bacaan & Evaluasi Mentor",
+          values: [{ check: true }, { check: true }, { check: false }],
+        },
+        {
+          feature: "Tracker Konsisten Bulanan",
+          values: [{ check: true }, { check: false }, { check: false }],
+        },
       ],
     },
     {
-      name: "Starter",
-      values: [
-        { check: true },
-        { check: true },
-        { check: true },
-        { check: true },
-        { check: true },
-        { check: true, note: "Evaluasi Awal" },
-        { check: false },
-        { check: false },
-        { check: true },
-        { check: true },
-        { check: false },
-        { check: false },
+      category: "Pengajar & Pendampingan",
+      rows: [
+        {
+          feature: "Garansi Bebas Ganti Pengajar",
+          values: [{ check: true }, { check: true }, { check: false }],
+        },
+        {
+          feature: "Konsultasi Pendampingan",
+          values: [{ check: true }, { check: true }, { check: false }],
+        },
+      ],
+    },
+    {
+      category: "Komunitas",
+      rows: [
+        {
+          feature: "Akses Qurantiva Circle",
+          values: [
+            { check: true, note: "1–3 bulan" },
+            { check: false },
+            { check: true, note: "1 batch" },
+          ],
+        },
       ],
     },
   ],
@@ -274,7 +347,7 @@ export const COMMUNITY = [
   {
     icon: "Sparkles",
     title: "Lingkungan Positif",
-    desc: "Dikelilingi orang-orang dengan frekuensi yang sama, ingin menjadi versi terbaik dirinya melalui petunjuk Al-Qur'an.",
+    desc: "Dikelilingi orang-orang dengan frekuensi yang sama, ingin menjadi versi terbaik dirimu melalui petunjuk Al-Qur'an.",
   },
 ];
 
@@ -314,7 +387,7 @@ export const FAQS = [
   {
     question: "Kenapa memilih Qurantiva dibanding belajar mandiri?",
     answer:
-      "Belajar membaca Al-Qur'an membutuhkan guru (talaqqi) untuk memastikan ketepatan makhraj dan tajwid secara langsung agar tidak mengubah arti. Di Qurantiva, Anda dibimbing oleh tutor bersertifikasi resmi yang ramah, komunikatif, memiliki kontrol kualitas yang ketat, serta jadwal yang fleksibel.",
+      "Belajar membaca Al-Qur'an membutuhkan guru (talaqqi) untuk memastikan ketepatan makhraj dan tajwid secara langsung agar tidak mengubah arti. Di Qurantiva, kamu dibimbing oleh tutor bersertifikasi resmi yang ramah, komunikatif, memiliki kontrol kualitas yang ketat, serta jadwal yang fleksibel.",
   },
   {
     question: "Usia berapa yang bisa ikut Qurantiva?",
@@ -324,7 +397,7 @@ export const FAQS = [
   {
     question: "Bagaimana jika berhalangan hadir?",
     answer:
-      "Anda dapat mengajukan reschedule (jadwal ulang) kelas dengan melakukan konfirmasi kepada admin atau tutor maksimal 2 jam sebelum kelas dimulai agar hak kuota belajar Anda tidak hangus.",
+      "Kamu dapat mengajukan reschedule (jadwal ulang) kelas dengan melakukan konfirmasi kepada admin atau tutor maksimal 2 jam sebelum kelas dimulai agar hak kuota belajar kamu tidak hangus.",
   },
   {
     question: "Metode apa yang digunakan di Qurantiva?",
@@ -334,52 +407,56 @@ export const FAQS = [
   {
     question: "Berapa durasi per pertemuan?",
     answer:
-      "Durasi belajar maksimal 50 menit (privat). Durasi ini dirancang sangat efisien agar murid tetap fokus, tidak jenuh, dan mudah diselipkan di sela-sela kesibukan harian.",
+      "Qurantiva menyediakan pilihan durasi fleksibel: Paket Praktis dengan durasi maksimal 30 menit per sesi, Paket Advance 60 menit per sesi, dan Kelas Berkelompok 90 menit per sesi. Durasi 30 menit cocok untuk belajar ringan di sela kesibukan, sementara 60 menit lebih intens untuk progres lebih cepat.",
   },
   {
-    question: "Apakah murid bisa memilih gender tutor?",
+    question: "Apakah saya bisa memilih gender tutor?",
     answer:
-      "Bisa dan sangat disarankan. Demi menjaga kenyamanan dan batasan syar'i, murid laki-laki akan dibimbing oleh tutor laki-laki, dan murid perempuan/muslimah akan dibimbing oleh tutor wanita (muslimah).",
+      "Bisa dan sangat disarankan. Demi menjaga kenyamanan dan batasan syar'i, kamu akan dibimbing oleh tutor sesuai gender — laki-laki oleh tutor laki-laki dan perempuan/muslimah oleh tutor wanita (muslimah).",
   },
   {
-    question: "Apakah murid akan mendapatkan sertifikat setelah lulus?",
+    question: "Apakah saya akan mendapatkan sertifikat setelah lulus?",
     answer:
-      "Ya. Selain fokus utama pada peningkatan kualitas bacaan yang divalidasi langsung oleh guru, murid yang telah menyelesaikan tingkatan jilid atau level tertentu akan mendapatkan progress report resmi dan sertifikat kelulusan.",
+      "Ya. Selain fokus utama pada peningkatan kualitas bacaan yang divalidasi langsung oleh guru, kamu yang telah menyelesaikan tingkatan jilid atau level tertentu akan mendapatkan progress report resmi dan sertifikat kelulusan.",
   },
   {
-    question: "Apakah ada laporan progres berkala setelah sesi mengaji selesai?",
+    question:
+      "Apakah ada laporan progres berkala setelah sesi mengaji selesai?",
     answer:
-      "Ada. Kami menyediakan laporan progres berkala untuk setiap peserta. Setelah sesi selesai, tutor akan memperbarui catatan perkembangan belajar Anda ke dalam dashboard sheet khusus. Sheet ini bisa diakses secara transparan kapan saja, baik oleh peserta maupun tutor, sehingga Anda bisa melihat langsung grafik peningkatan kualitas bacaan Anda dari waktu ke waktu.",
+      "Ada. Kami menyediakan laporan progres berkala untuk setiap peserta. Setelah sesi selesai, tutor akan memperbarui catatan perkembangan belajar kamu ke dalam dashboard sheet khusus. Sheet ini bisa diakses secara transparan kapan saja, baik oleh peserta maupun tutor, sehingga kamu bisa melihat langsung grafik peningkatan kualitas bacaan kamu dari waktu ke waktu.",
   },
   {
     question: "Apakah ada tes kemampuan terlebih dahulu sebelum mulai mengaji?",
     answer:
-      "Ada. Demi menjaga kualitas agar materi belajar pas dengan kemampuan Anda, Qurantiva menyediakan 3 opsi tes yang bisa dipilih sesuai kenyamanan Anda:\n\nOpsi 1: Lewat Kelas Starter (Bertemu Tutor Langsung) - Sesi privat 1-on-1 via Zoom selama 20 menit bersama tutor untuk dicek langsung kemampuannya dan mendapatkan laporan evaluasi resmi. (Infaq kelas starter: Rp25.000).\n\nOpsi 2: Mengisi Placement Test di Formulir Pendaftaran - Saat mengisi form daftar privat, pilih opsi \"Ya\" pada bagian tes. Anda cukup menjawab beberapa soal singkat dan mengunggah (upload) rekaman video/audio saat membaca Surat Al-Mu'minun ayat 1-10. Tim kami akan menganalisisnya dan Anda bisa langsung belajar sesuai level pada pertemuan pertama.\n\nOpsi 3: Tes Langsung di Pertemuan Pertama Mengaji - Jika Anda tidak ingin repot mengisi tes di form atau ikut kelas starter, Anda bisa langsung bayar dan ikut kelas. Namun, pertemuan pertama akan digunakan full oleh tutor untuk menguji kemampuan Anda, sehingga materi belajar yang sesuai baru akan dimulai pada pertemuan kedua.",
+      'Ada. Demi menjaga kualitas agar materi belajar pas dengan kemampuan kamu, Qurantiva menyediakan 3 opsi tes yang bisa dipilih sesuai kenyamanan kamu:\n\nOpsi 1: Lewat Kelas Starter (Bertemu Tutor Langsung) - Sesi privat 1-on-1 via Zoom selama 20 menit bersama tutor untuk dicek langsung kemampuannya dan mendapatkan laporan evaluasi resmi. (Infaq kelas starter: Rp25.000).\n\nOpsi 2: Mengisi Placement Test di Formulir Pendaftaran - Saat mengisi form daftar privat, pilih opsi "Ya" pada bagian tes. Kamu cukup menjawab beberapa soal singkat dan mengunggah (upload) rekaman video/audio saat membaca Surat Al-Mu\'minun ayat 1-10. Tim kami akan menganalisisnya dan kamu bisa langsung belajar sesuai level pada pertemuan pertama.\n\nOpsi 3: Tes Langsung di Pertemuan Pertama Mengaji - Jika kamu tidak ingin repot mengisi tes di form atau ikut kelas starter, kamu bisa langsung bayar dan ikut kelas. Namun, pertemuan pertama akan digunakan full oleh tutor untuk menguji kemampuan kamu, sehingga materi belajar yang sesuai baru akan dimulai pada pertemuan kedua.',
   },
   {
-    question: "Apakah ada program lanjutan setelah saya menyelesaikan kelas di Qurantiva?",
+    question:
+      "Apakah ada program lanjutan setelah saya menyelesaikan kelas di Qurantiva?",
     answer:
       "Ada. Khusus untuk seluruh alumni yang pernah belajar di Qurantiva, kami menyediakan komunitas Qurantiva Circle sebagai wadah untuk terus menjaga kelancaran bacaan, murajaah bersama, dan tetap terhubung dengan lingkungan belajar yang positif.",
   },
   {
     question: "Apa saja yang perlu saya siapkan sebelum kelas dimulai?",
     answer:
-      "Anda hanya perlu menyiapkan perangkat (HP/Laptop) dengan koneksi internet yang stabil, aplikasi Zoom atau Google Meet (buku jilid Metode Ummi akan kami sediakan jika Anda baru mulai dari dasar).",
+      "Kamu hanya perlu menyiapkan perangkat (HP/Laptop) dengan koneksi internet yang stabil, aplikasi Zoom atau Google Meet (buku jilid Metode Ummi akan kami sediakan jika kamu baru mulai dari dasar).",
   },
   {
-    question: "Bagaimana jika saya benar-benar mulai dari nol dan belum tahu huruf hijaiyah sama sekali?",
+    question:
+      "Bagaimana jika saya benar-benar mulai dari nol dan belum tahu huruf hijaiyah sama sekali?",
     answer:
-      "Tidak perlu khawatir. Justru Qurantiva adalah tempat yang paling aman untuk mulai dari nol. Tutor kami dilatih untuk membimbing dengan metode yang sangat sabar, ramah, dan tanpa menghakimi (no-judgmental). Anda akan diajarkan pelan-pelan dari pengenalan bentuk huruf paling dasar hingga lancar.",
+      "Tidak perlu khawatir. Justru Qurantiva adalah tempat yang paling aman untuk mulai dari nol. Tutor kami dilatih untuk membimbing dengan metode yang sangat sabar, ramah, dan tanpa menghakimi (no-judgmental). Kamu akan diajarkan pelan-pelan dari pengenalan bentuk huruf paling dasar hingga lancar.",
   },
   {
-    question: "Apakah paket belajar ini otomatis diperpanjang setelah sesi habis?",
+    question:
+      "Apakah paket belajar ini otomatis diperpanjang setelah sesi habis?",
     answer:
-      "Tidak. Setelah paket pertemuan Anda habis (baik paket 4, 8, atau 12 sesi), admin kami akan mengirimkan konfirmasi terlebih dahulu apakah Anda ingin melanjutkan ke paket berikutnya atau tidak. Tidak ada sistem potong saldo otomatis.",
+      "Tidak. Setelah paket pertemuan kamu habis (baik paket 4, 8, atau 12 sesi), admin kami akan mengirimkan konfirmasi terlebih dahulu apakah kamu ingin melanjutkan ke paket berikutnya atau tidak. Tidak ada sistem potong saldo otomatis.",
   },
   {
     question: "Apakah waktu belajar bisa berubah-ubah setiap minggu?",
     answer:
-      "Tergantung jenis kelas yang Anda pilih. Untuk Kelas Privat dan Kelas Starter, jadwalnya bersifat fleksibel dan bisa disesuaikan dengan waktu luang Anda. Namun, untuk Kelas Berkelompok, jadwalnya sudah ditetapkan secara tetap sejak awal program demi kenyamanan bersama seluruh peserta dalam kelompok tersebut.",
+      "Tergantung jenis kelas yang kamu pilih. Untuk Kelas Privat dan Kelas Starter, jadwalnya bersifat fleksibel dan bisa disesuaikan dengan waktu luang kamu. Namun, untuk Kelas Berkelompok, jadwalnya sudah ditetapkan secara tetap sejak awal program demi kenyamanan bersama seluruh peserta dalam kelompok tersebut.",
   },
 ];
 
@@ -395,9 +472,14 @@ export const PEKERJAAN_OPTIONS = [
 ];
 
 export const PAKET_OPTIONS = [
-  "Paket Privat I (4 Sesi) – Rp300.000",
-  "Paket Privat II (8 Sesi) – Rp570.000",
-  "Paket Privat III (12 Sesi) – Rp800.000",
-  "Kelas Berkelompok (10 Sesi) – Rp300.000",
-  "Kelas Starter (1 Sesi Trial) – Rp25.000",
+  "Paket Privat 30 Menit - Paket I (4 Sesi) - Rp180.000",
+  "Paket Privat 30 Menit - Paket II (6 Sesi) - Rp250.000",
+  "Paket Privat 30 Menit - Paket III (8 Sesi) - Rp340.000",
+  "Paket Privat 30 Menit - Paket IV (12 Sesi) - Rp480.000",
+  "Paket Privat 60 Menit - Paket I (4 Sesi) - Rp300.000",
+  "Paket Privat 60 Menit - Paket II (6 Sesi) - Rp450.000",
+  "Paket Privat 60 Menit - Paket III (8 Sesi) - Rp570.000",
+  "Paket Privat 60 Menit - Paket IV (12 Sesi) - Rp800.000",
+  "Kelas Starter (1 Sesi Trial) - Rp25.000",
+  "Kelas Berkelompok (10 Sesi) - Rp300.000",
 ];

@@ -15,6 +15,7 @@ export async function sendRegistrationEmail(data: {
   tanggalLahir: string;
   pekerjaan: string;
   asalKota: string;
+  pernahMendaftar: string;
   paket: string;
 }) {
   const transporter = nodemailer.createTransport({
@@ -33,6 +34,7 @@ export async function sendRegistrationEmail(data: {
     tanggalLahir: escapeHtml(data.tanggalLahir),
     pekerjaan: escapeHtml(data.pekerjaan),
     asalKota: escapeHtml(data.asalKota),
+    pernahMendaftar: escapeHtml(data.pernahMendaftar),
     paket: escapeHtml(data.paket),
   };
 
@@ -59,6 +61,10 @@ export async function sendRegistrationEmail(data: {
         <tr>
           <td style="padding: 8px 12px; border-bottom: 1px solid #e5e7eb; font-weight: bold;">Asal Kota</td>
           <td style="padding: 8px 12px; border-bottom: 1px solid #e5e7eb;">${safe.asalKota}</td>
+        </tr>
+        <tr>
+          <td style="padding: 8px 12px; border-bottom: 1px solid #e5e7eb; font-weight: bold;">Pernah Mendaftar</td>
+          <td style="padding: 8px 12px; border-bottom: 1px solid #e5e7eb;">${safe.pernahMendaftar}</td>
         </tr>
         <tr>
           <td style="padding: 8px 12px; border-bottom: 1px solid #e5e7eb; font-weight: bold;">Paket</td>

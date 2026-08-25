@@ -38,6 +38,12 @@ yarn-error.log*
 # vercel
 .vercel
 
+# python venv
+.venv/
+
+# test results / client briefs temp
+test-results/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

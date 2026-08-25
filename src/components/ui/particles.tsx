@@ -21,7 +21,7 @@ interface ParticlesProps {
 }
 
 export function Particles({
-  color = "#ff3366",
+  color = "var(--color-primary-500)",
   particleCount = 10000,
   particleSize = 35,
   animate = true,
@@ -29,12 +29,25 @@ export function Particles({
 }: ParticlesProps) {
   const mountRef = useRef<HTMLDivElement>(null);
 
+  const resolveColor = (c: string) => {
+    if (c.startsWith("var(")) {
+      const name = c.replace(/^var\(\s*--/, "--").replace(/\s*\)$/, "");
+      const value = getComputedStyle(document.documentElement)
+        .getPropertyValue(name)
+        .trim();
+      return value || c;
+    }
+    return c;
+  };
+
   useEffect(() => {
     const container = mountRef.current;
     if (!container) return;
 
     const isMobile = window.innerWidth < 768;
-    const effectiveCount = isMobile ? Math.floor(particleCount / 4) : particleCount;
+    const effectiveCount = isMobile
+      ? Math.floor(particleCount / 4)
+      : particleCount;
 
     let camera: PerspectiveCamera;
     let scene: Scene;
@@ -49,7 +62,7 @@ export function Particles({
         55,
         window.innerWidth / window.innerHeight,
         2,
-        2000
+        2000,
       );
       camera.position.z = 1000;
 
@@ -63,13 +76,13 @@ export function Particles({
         vertices.push(
           2000 * Math.random() - 1000,
           2000 * Math.random() - 1000,
-          2000 * Math.random() - 1000
+          2000 * Math.random() - 1000,
         );
       }
 
       geometry.setAttribute(
         "position",
-        new Float32BufferAttribute(vertices, 3)
+        new Float32BufferAttribute(vertices, 3),
       );
 
       const sprite = (() => {
@@ -92,7 +105,7 @@ export function Particles({
         alphaTest: 0.5,
         transparent: true,
       });
-      material.color.setStyle(color);
+      material.color.setStyle(resolveColor(color));
 
       const particles = new Points(geometry, material);
       scene.add(particles);
@@ -102,7 +115,9 @@ export function Particles({
         alpha: true,
         powerPreference: "high-performance",
       });
-      renderer.setPixelRatio(Math.min(window.devicePixelRatio, isMobile ? 1.5 : 2));
+      renderer.setPixelRatio(
+        Math.min(window.devicePixelRatio, isMobile ? 1.5 : 2),
+      );
       renderer.setSize(window.innerWidth, window.innerHeight);
       container.appendChild(renderer.domElement);
 

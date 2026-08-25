@@ -13,10 +13,9 @@ const variants: Record<Variant, string> = {
   primary:
     "bg-primary-500 text-accent-900 hover:bg-primary-600 shadow-lg shadow-primary-500/20",
   secondary:
-    "bg-accent-800 text-primary-500 hover:bg-accent-700 shadow-lg shadow-accent-800/20",
-  outline:
-    "border-2 border-primary-500 text-accent-900 hover:bg-primary-50",
-  ghost: "text-accent-800 hover:bg-primary-50",
+    "bg-accent-900 text-surface hover:bg-accent-900/90 shadow-lg shadow-accent-900/20",
+  outline: "border-2 border-primary-500 text-accent-900 hover:bg-paper",
+  ghost: "text-accent-900 hover:bg-paper",
 };
 
 const sizes: Record<Size, string> = {

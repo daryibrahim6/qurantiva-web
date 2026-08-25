@@ -1,35 +1,43 @@
 @import "tailwindcss";
 
 @theme {
-  /* Brand Colors — Kuning Qurantiva #FEDD01 */
-  --color-primary-50: #fffce5;
-  --color-primary-100: #fff8cc;
-  --color-primary-200: #fff099;
-  --color-primary-300: #ffe866;
-  --color-primary-400: #fee033;
-  --color-primary-500: #fedd01;
-  --color-primary-600: #d4b800;
-  --color-primary-700: #a89300;
-  --color-primary-800: #7a6d00;
-  --color-primary-900: #5c5200;
-  --color-primary-950: #3d3500;
+  /* Brand Colors — Kuning Qurantiva #FFD920 */
+  --color-primary-50: #ffffff;
+  --color-primary-100: #ffffff;
+  --color-primary-200: #ffffff;
+  --color-primary-300: #ffffff;
+  --color-primary-400: #ffffff;
+  --color-primary-500: #ffd920;
+  --color-primary-600: #ffd920;
+  --color-primary-700: #ffd920;
+  --color-primary-800: #ffd920;
+  --color-primary-900: #ffd920;
+  --color-primary-950: #ffd920;
 
-  /* Accent — Dark Navy #1C1C4E */
-  --color-accent-50: #f0f0f7;
-  --color-accent-100: #e0e0ef;
-  --color-accent-200: #c7c7df;
-  --color-accent-300: #a0a0c8;
-  --color-accent-400: #7070a5;
-  --color-accent-500: #4d4d80;
-  --color-accent-600: #383868;
-  --color-accent-700: #2a2a5a;
-  --color-accent-800: #1c1c4e;
-  --color-accent-900: #131338;
-  --color-accent-950: #0a0a24;
+  /* Accent — Dark Navy #1C1B4B */
+  --color-accent-50: #ffffff;
+  --color-accent-100: #ffffff;
+  --color-accent-200: #ffffff;
+  --color-accent-300: #ffffff;
+  --color-accent-400: #ffffff;
+  --color-accent-500: #1c1b4b;
+  --color-accent-600: #1c1b4b;
+  --color-accent-700: #1c1b4b;
+  --color-accent-800: #1c1b4b;
+  --color-accent-900: #1c1b4b;
+  --color-accent-950: #1c1b4b;
 
-  /* Neutral — Cream/Warm */
-  --color-cream: #f9f8f6;
+  /* Neutral — Putih & Abu */
+  --color-cream: #ffffff;
   --color-surface: #ffffff;
+  --color-paper: #f5f5f5;
+
+  /* Error — Merah untuk alert/validasi */
+  --color-error-500: #ef4444;
+  --color-error-600: #dc2626;
+
+  /* Third-party — Warna brand WhatsApp */
+  --color-whatsapp: #25d366;
 
   /* Fonts */
   --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
@@ -105,9 +113,56 @@ html {
   scroll-behavior: smooth;
 }
 
+.dot-pattern {
+  position: relative;
+}
+
+.dot-pattern::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background-image: radial-gradient(
+    circle,
+    var(--color-primary-500) 1px,
+    transparent 1px
+  );
+  background-size: 18px 18px;
+  opacity: 0.15;
+  pointer-events: none;
+}
+
+.dot-circle {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.dot-circle::before,
+.dot-circle::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  border: 2px dashed var(--color-primary-500);
+  opacity: 0.35;
+}
+
+.dot-circle::before {
+  width: 75%;
+  height: 75%;
+}
+
+.dot-circle::after {
+  width: 55%;
+  height: 55%;
+}
+
 body {
   overflow-x: clip;
-  background: var(--color-cream);
+  background: var(--color-surface);
   color: var(--color-accent-900);
   font-family: var(--font-sans);
 }

@@ -1,68 +1,130 @@
 import { Check, X } from "lucide-react";
 import { COMPARISON } from "@/lib/constants";
+import { cn } from "@/lib/utils";
 
 export function Comparison() {
+  const comparisonSchema = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "Perbandingan Paket Qurantiva",
+    itemListElement: COMPARISON.groups.flatMap((group, gi) =>
+      group.rows.map((row, ri) => ({
+        "@type": "ListItem",
+        position: `${gi + 1}.${ri + 1}`,
+        name: row.feature,
+      })),
+    ),
+  };
+
   return (
-    <section id="comparison" aria-labelledby="comparison-heading" className="bg-cream py-20 lg:py-28">
+    <section
+      id="comparison"
+      aria-labelledby="comparison-heading"
+      className="bg-paper py-20 lg:py-28"
+    >
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(comparisonSchema) }}
+      />
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mb-12">
-          <h2 id="comparison-heading" className="text-3xl font-bold text-accent-900 sm:text-4xl">
+          <h2
+            id="comparison-heading"
+            className="text-3xl font-bold text-accent-900 sm:text-4xl"
+          >
             Tabel Keuntungan
           </h2>
           <p className="mt-3 max-w-3xl text-lg text-accent-600">
-            Lihat apa yang kamu dapat di setiap program Qurantiva.
+            Lihat apa yang kamu dapat di setiap paket Qurantiva.
           </p>
         </div>
 
-        <div className="overflow-x-auto rounded-2xl border border-accent-100 bg-white">
+        <div className="overflow-x-auto rounded-2xl border border-accent-900/20 bg-surface shadow-sm shadow-accent-900/5">
           <table className="w-full">
             <thead>
-              <tr className="border-b border-accent-100 bg-cream">
-                <th className="px-4 py-4 text-left text-base font-bold text-accent-900">
+              <tr className="border-b border-accent-900/20">
+                <th
+                  scope="col"
+                  className="sticky left-0 z-10 border-r border-accent-900/10 bg-surface px-4 py-4 text-left text-base font-bold text-accent-900"
+                >
                   Fitur
                 </th>
-                {COMPARISON.programs.map((prog) => (
+                {COMPARISON.programs.map((name) => (
                   <th
-                    key={prog.name}
+                    key={name}
+                    scope="col"
                     className="px-4 py-4 text-center text-base font-bold text-accent-900 whitespace-nowrap"
                   >
-                    {prog.name}
+                    {name}
                   </th>
                 ))}
               </tr>
             </thead>
-            <tbody>
-              {COMPARISON.features.map((feature, fi) => (
-                <tr
-                  key={feature}
-                  className="border-b border-accent-50 last:border-0"
-                >
-                  <td className="px-4 py-3 text-base text-accent-700">
-                    {feature}
-                  </td>
-                  {COMPARISON.programs.map((prog) => {
-                    const cell = prog.values[fi];
-                    return (
+            {COMPARISON.groups.map((group) => (
+              <tbody
+                key={group.category}
+                className="border-b border-accent-900/10 last:border-0"
+              >
+                <tr className="group border-t border-accent-900/20 bg-paper">
+                  <th
+                    colSpan={COMPARISON.programs.length + 1}
+                    scope="rowgroup"
+                    className="px-4 py-2 text-left text-sm font-bold uppercase tracking-wide text-accent-900 transition-colors group-hover:bg-paper/80"
+                  >
+                    {group.category}
+                  </th>
+                </tr>
+                {group.rows.map((row) => (
+                  <tr
+                    key={row.feature}
+                    className="group border-b border-accent-900/10 last:border-0 transition-colors hover:bg-paper"
+                  >
+                    <th
+                      scope="row"
+                      className="sticky left-0 z-10 border-r border-accent-900/10 bg-surface px-4 py-3 text-left text-base font-medium text-accent-700 transition-colors group-hover:bg-paper"
+                    >
+                      {row.feature}
+                    </th>
+                    {row.values.map((cell, ci) => (
                       <td
-                        key={prog.name}
+                        key={`${row.feature}-${ci}`}
                         className="px-4 py-3 text-center align-top"
                       >
                         <div className="flex flex-col items-center gap-1">
                           {cell.check ? (
-                            <Check className="size-5 text-green-600" />
+                            <>
+                              <Check
+                                className="size-5 text-primary-500"
+                                aria-hidden
+                              />
+                              <span className="sr-only">Tersedia</span>
+                            </>
                           ) : (
-                            <X className="size-5 text-red-500" />
+                            <>
+                              <X
+                                className={cn(
+                                  "size-5",
+                                  cell.note
+                                    ? "text-accent-900/60"
+                                    : "text-accent-900/30",
+                                )}
+                                aria-hidden
+                              />
+                              <span className="sr-only">Tidak tersedia</span>
+                            </>
                           )}
                           {cell.note && (
-                            <span className="text-xs font-semibold text-primary-700">{cell.note}</span>
+                            <span className="text-xs font-medium text-accent-700">
+                              {cell.note}
+                            </span>
                           )}
                         </div>
                       </td>
-                    );
-                  })}
-                </tr>
-              ))}
-            </tbody>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            ))}
           </table>
         </div>
       </div>

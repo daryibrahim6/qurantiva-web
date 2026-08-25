@@ -5,7 +5,8 @@ const RATE_LIMIT = new Map<string, { count: number; resetTime: number }>();
 const MAX_LEN = 200;
 
 export async function POST(request: NextRequest) {
-  const ip = request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "unknown";
+  const ip =
+    request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "unknown";
   const now = Date.now();
   const limit = RATE_LIMIT.get(ip);
 
@@ -25,9 +26,15 @@ export async function POST(request: NextRequest) {
     const data = await request.json();
 
     if (
-      typeof data.nama !== "string" || data.nama.length < 3 || data.nama.length > MAX_LEN ||
-      typeof data.whatsapp !== "string" || data.whatsapp.length < 8 || data.whatsapp.length > 20 ||
-      typeof data.paket !== "string" || data.paket.length < 1 || data.paket.length > MAX_LEN
+      typeof data.nama !== "string" ||
+      data.nama.length < 3 ||
+      data.nama.length > MAX_LEN ||
+      typeof data.whatsapp !== "string" ||
+      data.whatsapp.length < 8 ||
+      data.whatsapp.length > 20 ||
+      typeof data.paket !== "string" ||
+      data.paket.length < 1 ||
+      data.paket.length > MAX_LEN
     ) {
       return NextResponse.json(
         { message: "Data tidak valid" },

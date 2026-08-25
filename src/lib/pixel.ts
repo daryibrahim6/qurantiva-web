@@ -1,9 +1,5 @@
 type PixelEvent =
-  | "PageView"
-  | "Lead"
-  | "InitiateCheckout"
-  | "Contact"
-  | "CompleteRegistration";
+  "PageView" | "Lead" | "InitiateCheckout" | "Contact" | "CompleteRegistration";
 
 declare global {
   interface Window {
@@ -17,7 +13,10 @@ export function trackEvent(event: PixelEvent, data?: Record<string, unknown>) {
   }
 }
 
-export function trackCustomEvent(event: string, data?: Record<string, unknown>) {
+export function trackCustomEvent(
+  event: string,
+  data?: Record<string, unknown>,
+) {
   if (typeof window !== "undefined" && window.fbq) {
     window.fbq("trackCustom", event, data);
   }

@@ -465,7 +465,7 @@ Paket: ${data.paket}`;
                       </ul>
                     </div>
 
-                    <div className="relative h-44 w-full shrink-0 self-end overflow-hidden sm:h-60 sm:w-48">
+                    <div className="relative aspect-[3/4] w-3/5 shrink-0 self-end overflow-hidden sm:w-48">
                       {isSelected ? (
                         <div className="absolute inset-0 flex items-center justify-center">
                           <div className="h-32 w-32 rounded-full border-2 border-dashed border-accent-900/30 sm:h-44 sm:w-44" />
@@ -478,8 +478,8 @@ Paket: ${data.paket}`;
                           src={cat.formImage}
                           alt={cat.name}
                           fill
-                          className="object-cover object-bottom"
-                          sizes="(max-width: 640px) 100vw, 240px"
+                          className="object-cover object-center"
+                          sizes="(max-width: 640px) 60vw, 192px"
                         />
                       )}
                     </div>

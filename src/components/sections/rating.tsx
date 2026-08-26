@@ -10,7 +10,6 @@ const PROGRAM_PHOTOS = [
   "/assets/testimonials/program-1.webp",
   "/assets/testimonials/program-2.webp",
   "/assets/testimonials/program-3.webp",
-  "/assets/testimonials/program-4.webp",
   "/assets/testimonials/program-5.webp",
 ];
 

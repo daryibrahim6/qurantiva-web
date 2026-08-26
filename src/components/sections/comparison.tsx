@@ -40,12 +40,12 @@ export function Comparison() {
         </div>
 
         <div className="overflow-x-auto rounded-2xl border border-accent-900/20 bg-surface shadow-sm shadow-accent-900/5">
-          <table className="w-full">
+          <table className="w-full table-fixed">
             <thead>
               <tr className="border-b border-accent-900/20">
                 <th
                   scope="col"
-                  className="sticky left-0 z-10 border-r border-accent-900/10 bg-surface px-4 py-4 text-left text-base font-bold text-accent-900"
+                  className="sticky left-0 z-10 w-[40%] border-r border-accent-900/10 bg-surface px-3 py-3 text-left text-sm font-bold text-accent-900 sm:px-4 sm:py-4 sm:text-base"
                 >
                   Fitur
                 </th>
@@ -53,7 +53,7 @@ export function Comparison() {
                   <th
                     key={name}
                     scope="col"
-                    className="px-4 py-4 text-center text-base font-bold text-accent-900 whitespace-nowrap"
+                    className="w-[20%] px-2 py-3 text-center text-sm font-bold text-accent-900 sm:px-4 sm:py-4 sm:text-base"
                   >
                     {name}
                   </th>
@@ -69,7 +69,7 @@ export function Comparison() {
                   <th
                     colSpan={COMPARISON.programs.length + 1}
                     scope="rowgroup"
-                    className="px-4 py-2 text-left text-sm font-bold uppercase tracking-wide text-accent-900 transition-colors group-hover:bg-paper/80"
+                    className="px-3 py-2 text-left text-xs font-bold uppercase tracking-wide text-accent-900 transition-colors group-hover:bg-paper/80 sm:px-4 sm:text-sm"
                   >
                     {group.category}
                   </th>
@@ -81,14 +81,14 @@ export function Comparison() {
                   >
                     <th
                       scope="row"
-                      className="sticky left-0 z-10 border-r border-accent-900/10 bg-surface px-4 py-3 text-left text-base font-medium text-accent-700 transition-colors group-hover:bg-paper"
+                      className="sticky left-0 z-10 w-[40%] border-r border-accent-900/10 bg-surface px-3 py-3 text-left text-sm font-medium text-accent-700 transition-colors group-hover:bg-paper break-words sm:px-4 sm:text-base"
                     >
                       {row.feature}
                     </th>
                     {row.values.map((cell, ci) => (
                       <td
                         key={`${row.feature}-${ci}`}
-                        className="px-4 py-3 text-center align-top"
+                        className="w-[20%] px-2 py-3 text-center align-top sm:px-4"
                       >
                         <div className="flex flex-col items-center gap-1">
                           {cell.check ? (
@@ -114,7 +114,7 @@ export function Comparison() {
                             </>
                           )}
                           {cell.note && (
-                            <span className="text-xs font-medium text-accent-700">
+                            <span className="break-words text-[10px] font-medium text-accent-700 sm:text-xs">
                               {cell.note}
                             </span>
                           )}

@@ -64,12 +64,6 @@ export function Navbar() {
 
   return (
     <>
-      <a
-        href="#main-content"
-        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-primary-500 focus:px-6 focus:py-3 focus:text-sm focus:font-semibold focus:text-accent-900 focus:outline-none focus:ring-2 focus:ring-accent-900 focus:ring-offset-2 focus:ring-offset-white"
-      >
-        Lewati ke konten utama
-      </a>
       <div
         className={cn(
           "fixed left-12 top-[28px] z-50 hidden sm:block transition-opacity duration-300",

@@ -3,7 +3,7 @@
 import { useState, useEffect, useRef } from "react";
 import { motion } from "motion/react";
 import Link from "next/link";
-import type { LucideIcon } from "lucide-react";
+import { Pencil, type LucideIcon } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 interface NavItem {
@@ -96,11 +96,14 @@ export function TubelightNavBar({ items, className }: NavBarProps) {
       {/* Mobile: Dock-style */}
       <div
         className={cn(
-          "fixed bottom-6 left-1/2 -translate-x-1/2 z-50 sm:hidden",
+          "fixed bottom-4 left-1/2 -translate-x-1/2 z-50 sm:hidden",
           className,
         )}
       >
-        <div className="flex items-center gap-1 rounded-2xl border border-paper bg-surface/95 p-2 shadow-lg shadow-accent-900/10">
+        <nav
+          className="flex items-end gap-1 rounded-2xl border border-paper bg-surface/95 p-2 shadow-lg shadow-accent-900/10"
+          aria-label="Navigasi bawah"
+        >
           {items.map((item) => {
             const Icon = item.icon;
             const isActive = activeTab === item.name;
@@ -110,34 +113,47 @@ export function TubelightNavBar({ items, className }: NavBarProps) {
                 href={item.url}
                 onClick={(e) => handleClick(e, item.name, item.url)}
                 aria-label={item.name}
-                className="group relative"
+                className={cn(
+                  "group flex min-w-[2.75rem] flex-col items-center gap-0.5 rounded-xl p-1.5 text-center transition-colors",
+                  isActive
+                    ? "text-accent-900"
+                    : "text-accent-600 hover:bg-paper hover:text-accent-900",
+                )}
               >
                 <motion.div
-                  whileHover={{ scale: 1.15, y: -2 }}
                   whileTap={{ scale: 0.9 }}
                   className={cn(
-                    "relative flex items-center justify-center rounded-xl p-2.5 transition-colors",
+                    "relative flex items-center justify-center rounded-xl p-2 transition-colors",
                     isActive
                       ? "bg-primary-500 text-accent-900"
-                      : "text-accent-600 hover:bg-paper hover:text-accent-900",
+                      : "bg-transparent",
                   )}
                 >
-                  <Icon size={22} strokeWidth={2.5} />
+                  <Icon size={20} strokeWidth={2.5} />
                   {isActive && (
-                    <div className="absolute -top-1 left-1/2 h-1 w-1 -translate-x-1/2 rounded-full bg-accent-900" />
+                    <span className="absolute -top-1 left-1/2 h-1 w-1 -translate-x-1/2 rounded-full bg-accent-900" />
                   )}
                 </motion.div>
-                <span
-                  className={cn(
-                    "pointer-events-none absolute -top-9 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-md bg-accent-900 px-2 py-1 text-xs text-surface opacity-0 transition-opacity group-hover:opacity-100",
-                  )}
-                >
+                <span className="max-w-full text-[10px] font-medium leading-none">
                   {item.name}
                 </span>
               </Link>
             );
           })}
-        </div>
+
+          <Link
+            href="/daftar"
+            aria-label="Daftar"
+            className="group flex min-w-[2.75rem] flex-col items-center gap-0.5 rounded-xl p-1.5 text-center text-accent-900 transition-colors hover:bg-paper"
+          >
+            <div className="relative flex items-center justify-center rounded-xl bg-primary-500 p-2 text-accent-900 shadow-sm">
+              <Pencil size={20} strokeWidth={2.5} />
+            </div>
+            <span className="max-w-full text-[10px] font-medium leading-none">
+              Daftar
+            </span>
+          </Link>
+        </nav>
       </div>
 
       {/* Desktop: Tubelight */}

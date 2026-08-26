@@ -418,14 +418,14 @@ Paket: ${data.paket}`;
                       }
                     }}
                     aria-pressed={isSelected}
-                    className="flex h-full w-full items-start text-left"
+                    className="flex h-full w-full flex-col items-start text-left sm:flex-row"
                   >
-                    <div className="flex flex-1 flex-col justify-start p-4 sm:p-5">
-                      <div className="mb-2 flex items-center gap-2">
-                        <span className="whitespace-nowrap text-base font-bold text-accent-900 sm:text-lg">
+                    <div className="flex min-w-0 flex-1 flex-col justify-start p-4 sm:p-5">
+                      <div className="mb-2 flex min-w-0 items-center gap-2">
+                        <span className="text-base font-bold text-accent-900 sm:whitespace-nowrap sm:text-lg">
                           {cat.formTitle}
                         </span>
-                        <span className="h-px flex-1 bg-accent-900/15"></span>
+                        <span className="h-px min-w-0 flex-1 bg-accent-900/15"></span>
                         <span
                           className={cn(
                             "shrink-0 rounded-full px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider",
@@ -441,7 +441,7 @@ Paket: ${data.paket}`;
                       <p className="text-xs font-medium text-accent-900/70">
                         Solusi Ngaji
                       </p>
-                      <p className="text-xl font-bold leading-tight text-accent-900 sm:text-2xl">
+                      <p className="break-words text-xl font-bold leading-tight text-accent-900 sm:text-2xl">
                         {cat.tagline}
                       </p>
 
@@ -459,16 +459,16 @@ Paket: ${data.paket}`;
                                   : "text-primary-500",
                               )}
                             />
-                            {feature}
+                            <span className="break-words">{feature}</span>
                           </li>
                         ))}
                       </ul>
                     </div>
 
-                    <div className="relative h-52 w-40 shrink-0 self-end overflow-hidden sm:h-60 sm:w-48">
+                    <div className="relative h-44 w-full shrink-0 self-end overflow-hidden sm:h-60 sm:w-48">
                       {isSelected ? (
                         <div className="absolute inset-0 flex items-center justify-center">
-                          <div className="h-36 w-36 rounded-full border-2 border-dashed border-accent-900/30 sm:h-44 sm:w-44" />
+                          <div className="h-32 w-32 rounded-full border-2 border-dashed border-accent-900/30 sm:h-44 sm:w-44" />
                         </div>
                       ) : (
                         <div className="dot-circle" />
@@ -479,7 +479,7 @@ Paket: ${data.paket}`;
                           alt={cat.name}
                           fill
                           className="object-cover object-bottom"
-                          sizes="(max-width: 640px) 160px, 240px"
+                          sizes="(max-width: 640px) 100vw, 240px"
                         />
                       )}
                     </div>
@@ -563,7 +563,7 @@ Paket: ${data.paket}`;
 
                             <p
                               className={cn(
-                                "mt-1 text-sm font-medium",
+                                "mt-1 break-words text-sm font-medium",
                                 selected
                                   ? "text-accent-900/80"
                                   : "text-accent-900/70",
@@ -574,7 +574,7 @@ Paket: ${data.paket}`;
                             {tier.circle && (
                               <p
                                 className={cn(
-                                  "mt-1 text-xs font-medium",
+                                  "mt-1 break-words text-xs font-medium",
                                   selected
                                     ? "text-accent-900/80"
                                     : "text-accent-900/70",
@@ -602,7 +602,9 @@ Paket: ${data.paket}`;
               <p className="text-sm font-medium text-accent-900/70">
                 Paket terpilih:
               </p>
-              <p className="text-lg font-bold text-accent-900">{paketValue}</p>
+              <p className="break-words text-lg font-bold text-accent-900">
+                {paketValue}
+              </p>
             </div>
           )}
 

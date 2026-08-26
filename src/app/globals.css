@@ -111,6 +111,7 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 .dot-pattern {
@@ -161,7 +162,7 @@ html {
 }
 
 body {
-  overflow-x: clip;
+  overflow-x: hidden;
   background: var(--color-surface);
   color: var(--color-accent-900);
   font-family: var(--font-sans);

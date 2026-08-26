@@ -17,7 +17,9 @@ export function getPackageFullValue(category: string, tierName: string) {
     PAKET_OPTIONS.find(
       (opt) =>
         opt.startsWith(category) &&
-        (opt.includes(` - ${tierName} `) || opt.includes(` - ${tierName} (`)),
+        (opt.includes(` - ${tierName} `) ||
+          opt.includes(` - ${tierName} (`) ||
+          opt.includes(`${tierName} (`)),
     ) ?? `${category} - ${tierName}`
   );
 }

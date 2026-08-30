@@ -42,12 +42,14 @@ function TierCard({
 
       <h3 className="mb-2 text-xl font-bold text-accent-900">{title}</h3>
       <div className="mb-6 flex flex-col gap-1">
-        <div className="flex items-baseline gap-1">
+        <div className="flex flex-wrap items-baseline gap-1">
           <span className="text-3xl font-bold text-accent-900">
             {tier.price}
           </span>
           {tier.period && (
-            <span className="text-base text-accent-900/70">{tier.period}</span>
+            <span className="whitespace-nowrap text-base text-accent-900/70 lg:text-sm">
+              {tier.period}
+            </span>
           )}
         </div>
         <p className="text-sm text-accent-900/70">{tier.meetings}</p>

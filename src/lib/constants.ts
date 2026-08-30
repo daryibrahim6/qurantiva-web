@@ -113,7 +113,7 @@ export const PRICING = [
       {
         name: "Paket III",
         price: "Rp340.000",
-        period: "/ 1 bulan",
+        period: "/ 2 bulan",
         meetings: "8x Pertemuan",
         duration: "Durasi Maksimal 30 Menit / sesi",
         circle: "Akses Qurantiva Circle (2 Bulan)",
@@ -121,7 +121,7 @@ export const PRICING = [
       {
         name: "Paket IV",
         price: "Rp480.000",
-        period: "/ 1 bulan",
+        period: "/ 3 bulan",
         meetings: "12x Pertemuan",
         duration: "Durasi Maksimal 30 Menit / sesi",
         circle: "Akses Qurantiva Circle (3 Bulan)",
@@ -166,7 +166,7 @@ export const PRICING = [
       {
         name: "Paket III",
         price: "Rp570.000",
-        period: "/ 1 bulan",
+        period: "/ 2 bulan",
         meetings: "8x Pertemuan",
         duration: "Durasi Maksimal 60 Menit / sesi",
         circle: "Akses Qurantiva Circle (2 Bulan)",
@@ -174,7 +174,7 @@ export const PRICING = [
       {
         name: "Paket IV",
         price: "Rp800.000",
-        period: "/ 1 bulan",
+        period: "/ 3 bulan",
         meetings: "12x Pertemuan",
         duration: "Durasi Maksimal 60 Menit / sesi",
         circle: "Akses Qurantiva Circle (3 Bulan)",

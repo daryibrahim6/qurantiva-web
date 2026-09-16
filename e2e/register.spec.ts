@@ -22,6 +22,9 @@ test.describe("Pendaftaran", () => {
     await page.route("/api/send-email", async (route) => {
       await route.fulfill({ status: 200, body: JSON.stringify({ ok: true }) });
     });
+    await page.context().route("**/wa.me/**", async (route) => {
+      await route.fulfill({ status: 200, body: "<html>ok</html>" });
+    });
 
     await page.goto("/daftar");
     await page.waitForLoadState("networkidle");
@@ -45,6 +48,9 @@ test.describe("Pendaftaran", () => {
     await page.route("/api/send-email", async (route) => {
       await new Promise((resolve) => setTimeout(resolve, 300));
       await route.fulfill({ status: 200, body: JSON.stringify({ ok: true }) });
+    });
+    await page.context().route("**/wa.me/**", async (route) => {
+      await route.fulfill({ status: 200, body: "<html>ok</html>" });
     });
 
     await page.goto("/daftar");

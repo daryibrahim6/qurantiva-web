@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Archived KonsulExpert project — reference docs/code, not part of this app
+    "archive_workflow/**",
   ]),
 ]);
 

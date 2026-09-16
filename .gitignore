@@ -44,6 +44,9 @@ yarn-error.log*
 # python venv
 .venv/
 
+# archived KonsulExpert project — reference only, not part of this app (109MB)
+archive_workflow/
+
 # test results / client briefs temp
 test-results/
 

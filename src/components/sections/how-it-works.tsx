@@ -54,11 +54,10 @@ export function HowItWorks() {
             id="how-heading"
             className="text-3xl font-bold text-accent-900 sm:text-4xl"
           >
-            Cara mulai
+            Kami tahu kamu sibuk
           </h2>
           <p className="mt-3 text-lg text-accent-600">
-            Tiga langkah. Dari daftar sampai ngaji pertama, cuma butuh satu
-            hari.
+            Cuma butuh 1 menit untuk mulai.
           </p>
         </div>
 

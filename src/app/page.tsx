@@ -9,14 +9,11 @@ import { Comparison } from "@/components/sections/comparison";
 const Rating = dynamic(() =>
   import("@/components/sections/rating").then((m) => m.Rating),
 );
-const Certificates = dynamic(() =>
-  import("@/components/sections/certificates").then((m) => m.Certificates),
+const AlurBelajar = dynamic(() =>
+  import("@/components/sections/alur-belajar").then((m) => m.AlurBelajar),
 );
 const Pricing = dynamic(() =>
   import("@/components/sections/pricing").then((m) => m.Pricing),
-);
-const Community = dynamic(() =>
-  import("@/components/sections/community").then((m) => m.Community),
 );
 const Faq = dynamic(() =>
   import("@/components/sections/faq").then((m) => m.Faq),
@@ -37,10 +34,9 @@ export default function Home() {
         <Comparison />
         <Features />
         <Rating />
-        <Certificates />
-        <Community />
-        <Faq />
+        <AlurBelajar />
         <Cta />
+        <Faq />
       </main>
     </>
   );

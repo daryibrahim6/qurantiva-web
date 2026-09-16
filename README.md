@@ -2,7 +2,7 @@
 
 Website Qurantiva — Platform pendidikan Al-Qur'an daring dengan metode privat 1-on-1 adaptif.
 
-**Ngaji Anywhere, Anytime, Anyone.**
+**Sudah lama ingin kembali belajar Al-Qur'an?**
 
 ## Tech Stack
 

@@ -44,25 +44,20 @@ export function Hero() {
               id="hero-heading"
               className="text-5xl font-bold leading-[1.05] text-surface text-balance sm:text-6xl lg:text-7xl"
             >
-              Ngaji
-              <br />
-              <span className="text-primary-500">Anywhere</span>
-              <span className="text-surface/70">,</span>{" "}
-              <span className="text-primary-500">Anytime</span>
-              <span className="text-surface/70">,</span>{" "}
-              <span className="font-serif text-primary-500">Anyone</span>
-              <span className="text-surface/70">.</span>
+              Sudah lama ingin kembali belajar{" "}
+              <span className="whitespace-nowrap text-primary-500">
+                Al-Qur&apos;an?
+              </span>
             </h1>
 
             <p className="mt-6 max-w-lg text-lg leading-relaxed text-surface/80 sm:text-xl">
-              Platform pendidikan Al-Qur&apos;an daring dengan metode privat
-              1-on-1 yang adaptif. Dipandu mentor hafidz bersertifikat, jadwal
-              fleksibel, dan tanpa rasa minder.
+              Qurantiva membantu kamu kembali belajar Al-Qur&apos;an secara
+              privat, 1-on-1, dengan waktu yang menyesuaikan kehidupanmu.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <ShimmerButton href="/daftar">
-                Coba kelas starter
+                Mulai Belajar
                 <ArrowRight className="size-5" />
               </ShimmerButton>
               <Link
@@ -74,27 +69,16 @@ export function Hero() {
               </Link>
             </div>
 
-            <div className="mt-12 flex flex-wrap items-center gap-x-6 gap-y-4">
-              <div className="flex flex-col">
-                <p className="text-3xl font-bold text-primary-500 sm:text-4xl">
-                  Ummi
-                </p>
-                <p className="mt-1 text-sm text-surface/70">Metode Ngaji</p>
-              </div>
-              <div className="hidden h-12 w-px bg-accent-700 sm:block" />
-              <div className="flex flex-col">
-                <p className="text-3xl font-bold text-primary-500 sm:text-4xl">
-                  1-on-1
-                </p>
-                <p className="mt-1 text-sm text-surface/70">Privat Eksklusif</p>
-              </div>
-              <div className="hidden h-12 w-px bg-accent-700 sm:block" />
-              <div className="flex flex-col">
-                <p className="text-3xl font-bold text-primary-500 sm:text-4xl">
-                  Rp25rb
-                </p>
-                <p className="mt-1 text-sm text-surface/70">Kelas Starter</p>
-              </div>
+            <div className="mt-12 flex flex-wrap items-center gap-x-4 gap-y-3 text-base font-medium text-surface/75">
+              <span>Privat 1-on-1</span>
+              <span aria-hidden="true" className="text-primary-500">
+                ·
+              </span>
+              <span>Mentor Tersertifikasi</span>
+              <span aria-hidden="true" className="text-primary-500">
+                ·
+              </span>
+              <span>Jadwal Fleksibel</span>
             </div>
           </div>
 

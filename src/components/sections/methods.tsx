@@ -1,9 +1,8 @@
 import {
   BookOpen,
-  Heart,
-  Target,
-  FileCheck,
-  Brain,
+  UserCheck,
+  ChartLine,
+  Users,
   Clock,
   ArrowRight,
   type LucideIcon,
@@ -13,10 +12,9 @@ import { METHODS } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 
 const ICONS = {
-  Heart,
-  Target,
-  FileCheck,
-  Brain,
+  UserCheck,
+  ChartLine,
+  Users,
   Clock,
 } satisfies Record<string, LucideIcon>;
 
@@ -49,31 +47,37 @@ export function Methods() {
             id="methods-heading"
             className="text-3xl font-bold text-accent-900 sm:text-4xl"
           >
-            Metode yang dipakai
+            Standar dalam Setiap Proses Belajar
           </h2>
           <p className="mt-3 max-w-3xl text-lg text-accent-600">
-            Pendekatan Ummi terstandar untuk bacaan yang tepat makhraj dan
-            tajwid sejak awal.
+            Kami menjaga kualitas pembelajaran dari metode, mentor, hingga
+            lingkungan belajar yang mendukung perkembanganmu.
           </p>
         </div>
 
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">
           <div className="relative flex flex-col justify-between overflow-hidden rounded-2xl bg-accent-950 p-7 sm:col-span-2">
-            <div className="flex size-12 items-center justify-center rounded-xl bg-primary-500">
-              <BookOpen className="size-6 text-accent-900" />
+            <div className="flex items-start justify-between">
+              <div className="flex size-12 items-center justify-center rounded-xl bg-primary-500">
+                <BookOpen className="size-6 text-accent-900" />
+              </div>
+              <span className="text-4xl font-bold tabular-nums text-surface/20">
+                01
+              </span>
             </div>
             <div>
               <h3 className="text-3xl font-bold text-surface/95 sm:text-4xl">
                 Metode Ummi
               </h3>
               <p className="mt-2 max-w-md text-base leading-relaxed text-surface/70">
-                Metode terstandar yang dipakai Qurantiva secara penuh. Berfokus
-                pada pendekatan ramah, tartil, dan terukur untuk segala usia.
+                Menggunakan Metode Ummi sebagai fondasi pembelajaran untuk
+                membangun bacaan Al-Qur&apos;an yang tepat, tartil, dan
+                bertahap.
               </p>
             </div>
             <div className="mt-6">
               <Link
-                href="#certificates"
+                href="#sertifikasi"
                 className="inline-flex items-center gap-2 text-sm font-semibold text-surface/90 transition-colors hover:text-primary-500"
               >
                 Lihat sertifikasi pengajar
@@ -90,7 +94,6 @@ export function Methods() {
                 className={cn(
                   "group relative flex flex-col rounded-2xl border border-accent-900/20 bg-surface p-6 transition-all duration-300",
                   "hover:-translate-y-1 hover:border-primary-500 hover:shadow-lg hover:shadow-primary-500/10",
-                  index === 4 && "sm:col-span-2 xl:col-span-3",
                 )}
               >
                 <div className="flex items-start justify-between">
@@ -98,7 +101,7 @@ export function Methods() {
                     <Icon className="size-5" />
                   </div>
                   <span className="text-4xl font-bold tabular-nums text-accent-900/30">
-                    {String(index + 1).padStart(2, "0")}
+                    {String(index + 2).padStart(2, "0")}
                   </span>
                 </div>
                 <h3 className="mt-4 text-xl font-bold text-accent-900">

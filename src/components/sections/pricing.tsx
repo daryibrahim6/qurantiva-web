@@ -19,6 +19,7 @@ function TierCard({
 }) {
   const fullValue = getPackageFullValue(category.category, tier.name);
   const title = category.tiers.length > 1 ? tier.name : category.category;
+  const frequency = "frequency" in tier ? tier.frequency : undefined;
 
   return (
     <motion.div
@@ -52,25 +53,32 @@ function TierCard({
             </span>
           )}
         </div>
-        <p className="text-sm text-accent-900/70">{tier.meetings}</p>
+        <p className="text-sm text-accent-900/70">
+          {frequency ?? tier.meetings}
+        </p>
         <p className="text-sm text-accent-900/70">{tier.duration}</p>
       </div>
 
       <ul className="mb-6 flex flex-1 flex-col gap-2">
+        {frequency && (
+          <li className="flex items-start gap-2 text-base text-accent-700">
+            <Check className="mt-0.5 size-4 shrink-0 text-accent-900" />
+            {tier.meetings}
+          </li>
+        )}
         {category.features.map((feature) => {
-          const displayFeature =
-            feature.gift && tier.circle ? tier.circle : feature.text;
+          const isGift = "gift" in feature && feature.gift;
           return (
             <li
               key={feature.text}
               className="flex items-start gap-2 text-base text-accent-700"
             >
-              {feature.gift ? (
+              {isGift ? (
                 <Gift className="mt-0.5 size-4 shrink-0 text-accent-900" />
               ) : (
                 <Check className="mt-0.5 size-4 shrink-0 text-accent-900" />
               )}
-              {displayFeature}
+              {feature.text}
             </li>
           );
         })}

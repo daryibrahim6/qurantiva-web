@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import dynamic from "next/dynamic";
 import Image from "next/image";
 import Link from "next/link";
-import { Home, Sparkles, Tag, Award, HelpCircle } from "lucide-react";
+import { Home, Sparkles, Tag, Route, HelpCircle } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const TubelightNavBar = dynamic(
@@ -17,7 +17,7 @@ const NAV_ITEMS = [
   { name: "Beranda", url: "/#hero", icon: Home },
   { name: "Keunggulan", url: "/#features", icon: Sparkles },
   { name: "Paket", url: "/#pricing", icon: Tag },
-  { name: "Sertifikasi", url: "/#certificates", icon: Award },
+  { name: "Alur Belajar", url: "/#alur-belajar", icon: Route },
   { name: "FAQ", url: "/#faq", icon: HelpCircle },
 ];
 
@@ -25,7 +25,6 @@ const DARK_SELECTORS = [
   "#hero",
   "#rating",
   "#rating-gallery",
-  "#community",
   "#cta",
   "footer",
 ];

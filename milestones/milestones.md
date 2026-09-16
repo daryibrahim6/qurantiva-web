@@ -16,7 +16,7 @@
 
 ---
 
-## Milestone 2 — Revisi Website (1) — IN PROGRESS 🔄
+## Milestone 2 — Revisi Website (1) — DONE ✅
 
 | Task | Status | Deskripsi |
 |---|---|---|
@@ -25,7 +25,7 @@
 | Keputusan user (Q1–Q4) | ✅ Done | Didelegasikan ("bagusnya aja"): IV /2bln, sertifikasi→sub-blok, CTA naik, tone "kamu" |
 | Tahap 2: Eksekusi revisi | ✅ Done | REV-01..07 + fix tooling (archive exclude, PLAYWRIGHT_PORT, wa.me intercept) |
 | Tahap 3: Verify | ✅ Done | tsc+eslint+build ✅, vitest 3/3 ✅, e2e 16/16 ✅ @3100 |
-| Track C: Visual multi-viewport | ✅ Parsial | Screenshot 6 viewport section direvisi ✅; sweep penuh (keyboard/SR/motion) belum → status CLEAR bukan AMAN |
+| Track C: Visual multi-viewport | ✅ Done | Screenshot 6 viewport + sweep penuh (keyboard/focus-visible, aria, kontras 8.4–16:1, reduced-motion empiris, anchor/heading/alt, micro-UX) → landing-page-flow **AMAN**. Caveat: tanpa sesi AT nyata |
 
 ---
 

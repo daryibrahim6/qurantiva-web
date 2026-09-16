@@ -61,9 +61,9 @@ Tidak dipakai di project ini: DB/Prisma/auth/payment rules (domain tidak ada).
 
 | Area | File |
 |---|---|
-| Komposisi halaman | `src/app/page.tsx` (urutan 11 section) |
-| Copy & data | `src/lib/constants.ts` (NAV_LINKS, FEATURES, METHODS, PRICING, COMPARISON, COMMUNITY, CERTIFICATES, FAQS, PAKET_OPTIONS) |
-| Section direvisi | `hero.tsx`, `how-it-works.tsx`, `methods.tsx`, `pricing.tsx`, `certificates.tsx`, `community.tsx`, `cta.tsx` |
+| Komposisi halaman | `src/app/page.tsx` — Navbar + 10 section (Hero → HowItWorks → Methods → Pricing → Comparison → Features → Rating → AlurBelajar → Cta → Faq) + Footer |
+| Copy & data | `src/lib/constants.ts` (CONTACTS, NAV_LINKS, FEATURES, METHODS, PRICING, COMPARISON, CERTIFICATES, FAQS, PEKERJAAN_OPTIONS, PAKET_OPTIONS — COMMUNITY sudah dihapus) |
+| Section direvisi | `hero.tsx`, `how-it-works.tsx`, `methods.tsx`, `pricing.tsx`, `alur-belajar.tsx` (baru, gantikan `certificates.tsx`), `cta.tsx` — `community.tsx` dihapus |
 | Form pendaftaran | `src/app/daftar/page.tsx`, `src/components/form/registration-form.tsx`, `src/app/api/send-email/route.ts` |
 | Brief | `docs/Briefing Revisi Website (1).pdf` (baru), `docs/Briefing Revisi Website.pdf` (revisi sebelumnya, sudah dieksekusi) |
 
@@ -71,6 +71,10 @@ Tidak dipakai di project ini: DB/Prisma/auth/payment rules (domain tidak ada).
 
 ## 5. Posisi Terakhir & Tahap Berikutnya
 
-Revisi Website (1): Tahap 0+1 selesai untuk `landing-page-flow` (16 Sep 2026) —
-7 item dipetakan ke kode, 4 keputusan OPEN menunggu user.
-Tahap berikutnya: keputusan user → Tahap 2 (Fix) → Tahap 3 (verify) → Track C visual.
+Revisi Website (1) **selesai penuh** (16 Sep 2026): Tahap 0–3 + Track C sweep done →
+`landing-page-flow` = **AMAN** (caveat: tanpa sesi AT nyata). `registration-flow` = CLEAR,
+`static-pages-flow` = DISTRIBUTED (CLEAR).
+
+Tahap berikutnya (open):
+- Keputusan bisnis: periode Paket IV 30-mnt `/2 bulan` vs `/3 bulan` (revertible 1 baris).
+- Track C untuk `registration-flow` kalau user mau (form interaktif — saat ini baru tercover e2e + label inspection).

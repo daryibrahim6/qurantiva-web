@@ -49,6 +49,8 @@ archive_workflow/
 
 # test results / client briefs temp
 test-results/
+# reports/test-results adalah dokumen workflow, bukan output Playwright
+!reports/test-results/
 
 # typescript
 *.tsbuildinfo

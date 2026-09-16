@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Plus_Jakarta_Sans, Amiri } from "next/font/google";
+import { MotionConfig } from "motion/react";
 import { cn } from "@/lib/utils";
 import { FloatingWhatsApp } from "@/components/ui/floating-whatsapp";
 import { Footer } from "@/components/sections/footer";
@@ -114,7 +115,7 @@ export default function RootLayout({
             alt=""
           />
         </noscript>
-        {children}
+        <MotionConfig reducedMotion="user">{children}</MotionConfig>
         <Footer />
         <FloatingWhatsApp />
         <script

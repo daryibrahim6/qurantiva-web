@@ -42,7 +42,7 @@ export function Hero() {
           <div className="max-w-2xl">
             <h1
               id="hero-heading"
-              className="text-5xl font-bold leading-[1.05] text-surface text-balance sm:text-6xl lg:text-7xl"
+              className="text-5xl font-extrabold tracking-tight leading-[1.05] text-surface text-balance sm:text-6xl lg:text-7xl"
             >
               Sudah lama ingin kembali belajar{" "}
               <span className="whitespace-nowrap text-primary-500">

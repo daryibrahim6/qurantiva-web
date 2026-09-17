@@ -52,3 +52,15 @@
 - Micro-UX: semua aksi non-navigasi (tabs, accordion) menghasilkan feedback visual.
 
 **Insiden tooling (terdokumentasi, bukan bug app):** probe sempat menunjukkan UI beku + 2 chunk JS 500 — penyebab: `next start` lama (PID 18972) melayani `.next` yang sudah ditimpa rebuild → chunk mismatch. Diperbaiki dengan kill PID + restart; setelah itu 0 respons ≥400, hidrasi hidup. Pelajaran: kill proses port via `taskkill //F //PID` di Git Bash (single `/` termangle jadi path).
+
+---
+
+## Perubahan visual hero (17 Sep 2026, sesi 3)
+
+**Trigger:** user — "slogan hero kurang bold". Keputusan: copy TIDAK diubah (pertanyaan brief dipertahankan), hanya berat visual.
+
+- Perubahan: `h1` hero `font-bold` → `font-extrabold` + `tracking-tight` (`hero.tsx`). Satu-satunya file berubah.
+- Verifikasi DOM: `font-weight: 800`, `letter-spacing: -1.2px` (mobile) / `-1.8px` (desktop); span nowrap "Al-Qur'an?" = 258px di dalam h1 288px @320 — tidak overflow; `scrollWidth` body bersih di 320/375/1440.
+- Screenshot: `reports/screenshots/hero-bold-{320,375,1440}.png`.
+- Gate: tsc ✅ eslint ✅ build ✅ e2e **16/16** @3101 ✅.
+- Catatan visual minor (pre-existing, bukan dari perubahan ini): di mobile 375 trust strip hero sebagian tertutup nav bottom fixed — sudah ada sebelumnya, tidak diubah karena di luar scope "ganti 1 aja".

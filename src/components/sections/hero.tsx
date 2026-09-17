@@ -23,7 +23,7 @@ export function Hero() {
     <section
       id="hero"
       aria-labelledby="hero-heading"
-      className="relative flex min-h-svh flex-col justify-center overflow-hidden bg-accent-950"
+      className="relative flex min-h-[calc(100svh-7rem)] flex-col justify-center overflow-hidden bg-accent-950 sm:min-h-svh"
     >
       {showParticles && (
         <Particles
@@ -37,7 +37,7 @@ export function Hero() {
 
       <div className="absolute inset-0 z-10 bg-gradient-to-b from-accent-950/40 via-accent-950/30 to-accent-950/80" />
 
-      <div className="relative z-20 mx-auto w-full max-w-7xl px-4 pt-28 pb-20 sm:px-6 lg:px-8 lg:pt-32 lg:pb-20">
+      <div className="relative z-20 mx-auto w-full max-w-7xl px-4 pt-16 pb-20 sm:px-6 sm:pt-28 lg:px-8 lg:pt-32 lg:pb-20">
         <div className="grid items-stretch gap-12 lg:grid-cols-2">
           <div className="max-w-2xl">
             <h1
@@ -69,7 +69,7 @@ export function Hero() {
               </Link>
             </div>
 
-            <div className="mt-12 flex flex-wrap items-center gap-x-4 gap-y-3 text-base font-medium text-surface/75">
+            <div className="mt-8 flex flex-wrap items-center gap-x-4 gap-y-3 text-base font-medium text-surface/75 sm:mt-12">
               <span>Privat 1-on-1</span>
               <span aria-hidden="true" className="text-primary-500">
                 ·

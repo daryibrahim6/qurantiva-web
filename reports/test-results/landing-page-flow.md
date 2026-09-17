@@ -63,4 +63,19 @@
 - Verifikasi DOM: `font-weight: 800`, `letter-spacing: -1.2px` (mobile) / `-1.8px` (desktop); span nowrap "Al-Qur'an?" = 258px di dalam h1 288px @320 — tidak overflow; `scrollWidth` body bersih di 320/375/1440.
 - Screenshot: `reports/screenshots/hero-bold-{320,375,1440}.png`.
 - Gate: tsc ✅ eslint ✅ build ✅ e2e **16/16** @3101 ✅.
-- Catatan visual minor (pre-existing, bukan dari perubahan ini): di mobile 375 trust strip hero sebagian tertutup nav bottom fixed — sudah ada sebelumnya, tidak diubah karena di luar scope "ganti 1 aja".
+- Catatan visual minor (pre-existing, bukan dari perubahan ini): di mobile 375 trust strip hero sebagian tertutup nav bottom fixed — sudah ada sebelumnya, tidak diubah karena di luar scope "ganti 1 aja". **→ FIXED di sesi 4 (lihat bawah).**
+
+---
+
+## Sesi 4 — penutupan catatan tersisa (17 Sep 2026)
+
+**Fix 1 — trust strip mobile ketutup nav bottom (pre-existing nit → FIXED):**
+
+- Root cause: hero `min-h-svh justify-center` — section content-driven lebih tinggi dari viewport; strip (elemen terakhir) mendarat di zona nav bottom fixed (`bottom-4` + ~76px). Padding ekstra terserap centering (dicoba `pb-32` → clearance tetap -55px).
+- Fix final: `min-h-[calc(100svh-7rem)] sm:min-h-svh` di section (reserve footprint nav) + `pt-28→pt-16` mobile saja (nav atas tidak ada di mobile — `hidden sm:block`) + strip `mt-12→mt-8` mobile saja.
+- Verifikasi DOM @375×740: `stripBottom=535`, `navTop=636` → **clearance +101px** (sebelumnya -55px). Screenshot `reports/screenshots/hero-strip-fix-375.png` — kedua baris strip terbaca penuh.
+- Desktop/tablet tidak berubah (semua perubahan di-scoped `<sm`/`sm:`).
+
+**Keputusan 2 — Paket IV 30-mnt `/2 bulan` FINAL** — user memilih tetap `/2 bulan` mengikuti brief (1) literal (17 Sep). Tidak ada perubahan kode; flag laporan ditutup.
+
+**Gate sesi 4:** `tsc` ✅ · `eslint` ✅ · `build` ✅ · `e2e` 16/16 ✅ @3101.

@@ -80,3 +80,5 @@
 - "Nx Pertemuan" kini ada di checklist DAN implicit di frekuensi (contoh "1x Seminggu") — tidak ada duplikasi literal; under-price menampilkan frekuensi sesuai pola brief.
 - Screen-reader/AT nyata (NVDA/JAWS) tidak tersedia di environment ini — yang diverifikasi: struktur ARIA, roles, tab order, focus ring. Sesi AT manual tetap disarankan kalau sempat.
 - Vitest warning non-blocking: `vitest.config.ts` ESM vs `configLoader: 'native'` — warning saja, test pass.
+- ~~Paket IV 30-mnt `/2 bulan` flag open~~ → **RESOLVED 17 Sep** — user konfirmasi tetap `/2 bulan` per brief literal.
+- ~~Trust strip mobile tertutup nav bottom~~ → **FIXED 17 Sep** — `min-h-[calc(100svh-7rem)] sm:min-h-svh` + `pt-16`/`mt-8` mobile; clearance -55px → +101px verified.

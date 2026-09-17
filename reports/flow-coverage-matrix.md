@@ -5,7 +5,7 @@ Kontrak: jumlah file di `reports/audit/*.md` = **3 flow**.
 
 | # | Flow | Tier | Prioritas | Status | Next Action |
 |---|---|---|---|---|---|
-| 1 | `landing-page-flow` | Core | P0 | AMAN | Revisi (1) + Track C sweep selesai (16 Sep): keyboard/aria/kontras/reduced-motion(MotionConfig)/anchor/heading/alt/micro-UX verified; gate re-run hijau. Caveat: tanpa sesi AT nyata. Open flag: periode Paket IV (keputusan bisnis, revertible). |
+| 1 | `landing-page-flow` | Core | P0 | AMAN | Revisi (1) + Track C sweep selesai + hero extrabold + trust-strip fix (17 Sep). Gate re-run hijau setiap perubahan. Caveat: tanpa sesi AT nyata. Tidak ada flag open — Paket IV `/2 bulan` resolved per brief. |
 | 2 | `registration-flow` | Supporting | P1 | CLEAR | Regression gate hijau pasca-revisi (16/16 e2e). Track C dijadwalkan terpisah kalau user mau. |
 | 3 | `static-pages-flow` | Distributed | P3 | DISTRIBUTED (CLEAR) | Tidak ada aksi — ikut tercover via 2 parent. Re-evaluasi kalau konten legal berubah. |
 

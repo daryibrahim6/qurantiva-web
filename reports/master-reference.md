@@ -76,5 +76,4 @@ Revisi Website (1) **selesai penuh** (16 Sep 2026): Tahap 0–3 + Track C sweep 
 `static-pages-flow` = DISTRIBUTED (CLEAR).
 
 Tahap berikutnya (open):
-- Keputusan bisnis: periode Paket IV 30-mnt `/2 bulan` vs `/3 bulan` (revertible 1 baris).
 - Track C untuk `registration-flow` kalau user mau (form interaktif — saat ini baru tercover e2e + label inspection).
